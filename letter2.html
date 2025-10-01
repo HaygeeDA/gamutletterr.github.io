@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editable Letter 2</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="editor-pane no-print">
+      <h2>Edit Letter 2 Details</h2>
+      <label>Date:</label>
+      <input type="text" id="edit-date" value="1st October, 2025">
+      <label>Through (HR):</label>
+      <input type="text" id="edit-hr" value="THE HR">
+      <label>Subject:</label>
+      <input type="text" id="edit-subject" value="REQUEST FOR ...">
+      <label>Letter Body:</label>
+      <textarea id="edit-body" rows="8">Type your full letter body here...</textarea>
+      <label>Name:</label>
+      <input type="text" id="edit-name" value="Your Name">
+      <label>Title:</label>
+      <input type="text" id="edit-title" value="Your Title">
+    </div>
+    <div class="actions no-print">
+      <button id="print-btn" class="button-secondary">Print</button>
+      <button id="save-pdf-btn" class="button-secondary">Save as PDF</button>
+      <button id="save-doc-btn" class="button-secondary"> Save as DOC</button>
+    </div>
+    <div id="letter-content" class="letter">
+      <p class="date"><span id="letter-date">1st October, 2025</span></p>
+      <p>THROUGH: <span id="letter-hr">THE HR</span>,</p>
+      <p>TO: THE MD Gamut Security and Escort Services Limited.</p>
+      <p>Dear Sir,</p>
+      <p class="subject-line"><strong id="letter-subject">REQUEST FOR ...</strong></p>
+      <p id="letter-body">Type your full letter body here...</p>
+      <p>Sincerely,</p>
+      <p><span id="letter-name">Your Name</span></p>
+      <p><span id="letter-title">Your Title</span></p>
+      <p>_________________________</p>
+    
+    </div>
+  </div>
+  <script src="script2.js"></script>
+</body>
+</html>
